@@ -4,7 +4,7 @@
  */
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "onlurk",
+  "name": "onlurk-web",
   "compatibility_date": "2026-05-16",
   "main": "server/main.ts",
   "assets": {
