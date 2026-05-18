@@ -1,0 +1,3 @@
+type HonoBindings = {
+  VERSION: string
+}
